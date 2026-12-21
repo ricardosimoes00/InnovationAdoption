@@ -8,6 +8,8 @@ A small Python implementation of the technology-adoption model of
 written in the normalised notation of Moreira (2023), λ = X / X_h. With no changes it reproduces the
 paper's example (base parameters, Figures 1 and 2); any parameter can be changed.
 
+Code developed with AI assistance. Reviewed, tested and verified by the author.
+
 ## Install
 
 ```bash
